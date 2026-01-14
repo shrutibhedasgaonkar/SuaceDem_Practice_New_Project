@@ -22,7 +22,7 @@ class Test_Cart:
         expected_product = "Sauce Labs Fleece Jacket"
         assert expected_product == product_name_in_cart
         print("I have done changes here to learn github")
-        print("I have created new branch")
+        print("I have created new branch added as Shruti Changes")
 
         cart_page.click_on_checkout_button()
 
